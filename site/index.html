@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Растрата — бесплатный трекер времени в приложениях на Windows</title>
+    <meta
+      name="description"
+      content="Растрата — бесплатный трекер времени в приложениях и на сайтах для Windows. Статистика за любой период, 38 тем, статус в Discord. Данные хранятся только у тебя."
+    />
+    <link rel="canonical" href="https://boochear.github.io/rastrata/" />
+    <meta property="og:site_name" content="Растрата" />
+    <meta
+      property="og:title"
+      content="Растрата — трекер времени в приложениях"
+    />
+    <meta
+      property="og:description"
+      content="Сколько времени на самом деле уходит на приложения. Windows, бесплатно."
+    />
+    <meta property="og:url" content="https://boochear.github.io/rastrata/" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta
+      property="og:image"
+      content="https://boochear.github.io/rastrata/screenshots/ru.jpg"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Растрата",
+        "alternateName": "Rastrata",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Windows 10, Windows 11",
+        "inLanguage": "ru",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": { "@type": "Person", "name": "Boochear" },
+        "downloadUrl": "https://github.com/boochear/rastrata/releases/latest"
+      }
+    </script>
+    <link rel="icon" type="image/png" href="media/icon.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="rain" id="rain" aria-hidden="true"></div>
+
+    <main class="card">
+      <img
+        class="logo"
+        src="media/icon.png"
+        alt="Растрата"
+        width="150"
+        height="150"
+      />
+      <h1 class="nickname">Растрата</h1>
+      <p class="tagline">
+        Растрата - это лёгкое desktop-приложение, которое отслеживает, сколько
+        времени ты проводишь в каждой программе, и показывает статистику за
+        любой период: от сегодняшнего дня до всего времени использования.
+      </p>
+
+      <div class="actions">
+        <a
+          class="link-item link-item--big"
+          id="dlBtn"
+          href="https://github.com/boochear/rastrata/releases/latest"
+        >
+          <span class="link-text">
+            <span class="link-label">Скачать для Windows</span>
+            <span class="link-desc" id="dlCount"
+              >бесплатно · Windows 10/11 · без установки</span
+            >
+          </span>
+        </a>
+        <a
+          class="link-item"
+          href="https://github.com/boochear/rastrata"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            src="media/github.svg"
+            class="link-icon"
+            alt=""
+            width="20"
+            height="20"
+          />
+          <span class="link-text">
+            <span class="link-label">GitHub</span>
+            <span class="link-desc">код и релизы</span>
+          </span>
+        </a>
+      </div>
+
+      <img
+        class="shot"
+        src="screenshots/ru.jpg"
+        alt="Окно Растраты со статистикой по приложениям"
+        width="1920"
+        height="1080"
+      />
+
+      <h2 class="heading">Что умеет</h2>
+      <div class="features">
+        <div class="feature">
+          <span class="link-label">Отслеживание в реальном времени</span
+          ><span class="link-desc"
+            >активное приложение определяется мгновенно, без опроса и лишней
+            нагрузки на систему</span
+          >
+        </div>
+        <div class="feature">
+          <span class="link-label">Исключение приложений</span
+          ><span class="link-desc">для отслеживания</span>
+        </div>
+        <div class="feature">
+          <span class="link-label">Отслеживание сайтов</span
+          ><span class="link-desc">с отображением их иконок</span>
+        </div>
+        <div class="feature">
+          <span class="link-label">Статистика по периодам</span
+          ><span class="link-desc"
+            >сегодня, вчера, 7 дней, 30 дней, год, за всё время</span
+          >
+        </div>
+        <div class="feature">
+          <span class="link-label">Визуализация данных</span
+          ><span class="link-desc"
+            >интерактивные диаграммы по приложениям и по дням с детализацией:
+            клик по приложению показывает его использование по дням, клик по дню
+            показывает приложения за этот день</span
+          >
+        </div>
+        <div class="feature">
+          <span class="link-label">Статистика</span
+          ><span class="link-desc"
+            >топ приложений, сравнение времени в приложениях с сутками (24
+            часа), всё это меняется под выбранную тему</span
+          >
+        </div>
+        <div class="feature">
+          <span class="link-label">Календарь</span
+          ><span class="link-desc"
+            >12 последних месяцев с активностью каждого дня</span
+          >
+        </div>
+        <div class="feature">
+          <span class="link-label">Итоги</span
+          ><span class="link-desc"
+            >за месяц, сезон, год и просмотр прошлых итогов</span
+          >
+        </div>
+        <div class="feature">
+          <span class="link-label">38 тем</span
+          ><span class="link-desc"
+            >от классической чёрно-белой до Windows XP, Evangelion, Glitchcore,
+            Terraria, Minecraft и мягких тёмных палитр</span
+          >
+        </div>
+        <div class="feature">
+          <span class="link-label">4 сезонные темы</span
+          ><span class="link-desc">Весенняя, Летняя, Осенняя, Зимняя</span>
+        </div>
+        <div class="feature">
+          <span class="link-label">4 праздничные темы</span
+          ><span class="link-desc"
+            >Хеллоуин, Новый год, День благодарения, День с самой длинной
+            ночью</span
+          >
+        </div>
+        <div class="feature">
+          <span class="link-label">Анимация каждой темы</span>
+        </div>
+        <div class="feature">
+          <span class="link-label">Разделение тем на тёмные и светлые</span>
+        </div>
+        <div class="feature">
+          <span class="link-label">Автосмена темы</span
+          ><span class="link-desc"
+            >во время праздников, сезонов и ночного сеанса</span
+          >
+        </div>
+        <div class="feature">
+          <span class="link-label">Время ночного сеанса</span
+          ><span class="link-desc"
+            >выбери, когда ночной сеанс начинается и заканчивается</span
+          >
+        </div>
+        <div class="feature"><span class="link-label">Свечение</span></div>
+        <div class="feature"><span class="link-label">Блюр фона</span></div>
+        <div class="feature">
+          <span class="link-label">Растягиваемое окно настроек</span
+          ><span class="link-desc"
+            >его размер по умолчанию совпадает с размером главного окна</span
+          >
+        </div>
+        <div class="feature">
+          <span class="link-label">Свой размер окна</span>
+        </div>
+        <div class="feature">
+          <span class="link-label">Поиск настроек</span>
+        </div>
+        <div class="feature">
+          <span class="link-label">Свои шрифты</span
+          ><span class="link-desc"
+            >можно выбрать любой шрифт, установленный в системе</span
+          >
+        </div>
+        <div class="feature">
+          <span class="link-label">93 языка</span
+          ><span class="link-desc"
+            >интерфейс сам подстраивается под язык системы, переключить его
+            можно в настройках</span
+          >
+        </div>
+        <div class="feature">
+          <span class="link-label">Экспорт данных</span
+          ><span class="link-desc"
+            >вся история копируется в папку на рабочем столе в виде обычных
+            JSON-файлов</span
+          >
+        </div>
+        <div class="feature">
+          <span class="link-label">Иконки приложений</span
+          ><span class="link-desc"
+            >список показывает реальные иконки процессов</span
+          >
+        </div>
+        <div class="feature">
+          <span class="link-label">Автозапуск с системой</span
+          ><span class="link-desc"
+            >со сворачиванием в трей, без лишних окон при старте Windows</span
+          >
+        </div>
+        <div class="feature">
+          <span class="link-label">Ярлык на рабочем столе</span
+          ><span class="link-desc">создаётся в один клик из настроек</span>
+        </div>
+        <div class="feature">
+          <span class="link-label">Автообновление</span
+          ><span class="link-desc"
+            >приложение само проверяет новые версии на GitHub и
+            обновляется</span
+          >
+        </div>
+        <div class="feature">
+          <span class="link-label">Приватность</span
+          ><span class="link-desc"
+            >вся статистика хранится локально, ничего не отправляется на
+            сервер</span
+          >
+        </div>
+        <div class="feature">
+          <span class="link-label">Интеграция с Discord</span
+          ><span class="link-desc"
+            >статус в профиле со своими строками и переменными</span
+          >
+        </div>
+        <div class="feature">
+          <span class="link-label">Минимальная нагрузка на систему</span
+          ><span class="link-desc">при этом никаких задержек</span>
+        </div>
+      </div>
+
+      <h2 class="heading">Данные только у тебя</h2>
+      <p class="note">
+        Всё хранится в обычных JSON-файлах рядом с программой. Ничего не
+        отправляется на сервер, регистрации нет. Историю можно выгрузить одной
+        кнопкой и открыть в Excel.
+      </p>
+
+      <h2 class="heading">Как начать</h2>
+      <ol class="todo">
+        <li class="todo-item">
+          <span class="todo-text">Скачай архив из релизов</span>
+        </li>
+        <li class="todo-item">
+          <span class="todo-text">Распакуй в любую папку</span>
+        </li>
+        <li class="todo-item">
+          <span class="todo-text">Запусти Rastrata.exe</span>
+        </li>
+      </ol>
+      <p class="note">
+        Программа сама проверяет обновления на GitHub и ставит их.
+      </p>
+
+      <div class="counter">
+        <img
+          src="media/eye.svg"
+          class="counter-icon"
+          alt="Просмотры"
+          width="20"
+          height="20"
+        />
+        <span id="visits">…</span>
+      </div>
+      <p class="foot">
+        Бесплатно, но без изменения и перепродажи ·
+        <a
+          href="https://t.me/boochear"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Boochear</a
+        >
+      </p>
+    </main>
+
+    <script>
+      var el = document.getElementById("visits");
+      var ctrl = new AbortController();
+      setTimeout(function () {
+        ctrl.abort();
+      }, 8000);
+      fetch("https://abacus.jasoncameron.dev/hit/boochear-rastrata/visits", {
+        signal: ctrl.signal,
+      })
+        .then(function (r) {
+          return r.json();
+        })
+        .then(function (d) {
+          el.textContent = d.value;
+        })
+        .catch(function () {
+          el.textContent = "—";
+        });
+    </script>
+
+    <script>
+      (function () {
+        var rain = document.getElementById("rain");
+        if (!rain || matchMedia("(prefers-reduced-motion: reduce)").matches)
+          return;
+        var count = innerWidth < 600 ? 18 : 36;
+        var frag = document.createDocumentFragment();
+        for (var i = 0; i < count; i++) {
+          var d = document.createElement("i");
+          var near = Math.random() < 0.35;
+          var dur = near ? 2.2 + Math.random() * 1.5 : 4 + Math.random() * 3;
+          d.className = near ? "drop near" : "drop";
+          d.style.left = Math.random() * 100 + "%";
+          d.style.height =
+            (near ? 70 + Math.random() * 60 : 40 + Math.random() * 40) + "px";
+          d.style.animationDuration = dur + "s";
+          d.style.animationDelay = -Math.random() * dur + "s";
+          frag.appendChild(d);
+        }
+        rain.appendChild(frag);
+        document.addEventListener("visibilitychange", function () {
+          rain.classList.toggle("paused", document.hidden);
+        });
+      })();
+    </script>
+
+    <script>
+      var dlBtn = document.getElementById("dlBtn");
+      var dlCount = document.getElementById("dlCount");
+      fetch(
+        "https://api.github.com/repos/boochear/rastrata/releases?per_page=100",
+      )
+        .then(function (r) {
+          return r.json();
+        })
+        .then(function (list) {
+          var total = 0;
+          var url = null;
+          list.forEach(function (rel) {
+            if (rel.draft) return;
+            rel.assets.forEach(function (a) {
+              total += a.download_count;
+              if (!url && !rel.prerelease && /win-x64-full\.zip$/.test(a.name))
+                url = a.browser_download_url;
+            });
+          });
+          if (url) dlBtn.href = url;
+          dlCount.textContent =
+            "бесплатно · Windows 10/11 · скачали " +
+            total.toLocaleString("ru-RU") +
+            " раз";
+        })
+        .catch(function () {});
+    </script>
+  </body>
+</html>
