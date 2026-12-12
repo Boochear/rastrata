@@ -36,7 +36,7 @@ const { keysOf, previousFull, summarize, rangeLabel } = require("./js/summary");
 const { createSiteIcons } = require("./js/site-icons");
 
 const APP_NAME = "Rastrata";
-const SAVE_INTERVAL = 5000;
+const SAVE_INTERVAL = 60000;
 const pkg = require("./package.json");
 
 let settings = loadSettings();
