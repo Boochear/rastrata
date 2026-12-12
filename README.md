@@ -24,7 +24,7 @@ Rastrata is a lightweight desktop app that tracks how much time you spend in eac
 - **Statistics:** top apps, time in apps compared with the 24 hours of a day, and all of it follows the selected theme
 - **Calendar:** the last 12 months with the activity of every day
 - **Summaries:** for a month, a season and a year, with the ability to browse past summaries
-- **38 themes:** from the classic black-and-white to Windows XP, Evangelion, Glitchcore, Terraria, Minecraft, and soft dark palettes
+- **41 themes:** from the classic black-and-white to Windows XP, Evangelion, Glitchcore, Terraria, Minecraft, and soft dark palettes
   - 4 seasonal themes: Spring, Summer, Autumn, Winter
   - 4 holiday themes: Halloween, New Year, Thanksgiving, Longest Night Day
 - **Animation for every theme**
@@ -47,10 +47,9 @@ Rastrata is a lightweight desktop app that tracks how much time you spend in eac
 - **Discord integration:** a profile status with your own lines and variables, see [below](#discord-integration) for details
 - **Minimal system load:** with no delays
 
-
 ## Screenshot
-<img width="1920" alt="Rastrata" src="screenshots/en.jpg"/>
 
+<img width="1920" alt="Rastrata" src="preview/en.jpg"/>
 
 ## Installation
 
@@ -87,24 +86,24 @@ You can turn it on in **Settings → Integrations → Discord status**.
 
 ### Settings
 
-| Setting | What it does |
-|---|---|
-| **First line** | Template for the top line of the status. If empty, `Using {app}` is used |
-| **Second line** | Template for the bottom line of the status. If empty, `Today: {time}` is used |
+| Setting                | What it does                                                                              |
+| ---------------------- | ----------------------------------------------------------------------------------------- |
+| **First line**         | Template for the top line of the status. If empty, `Using {app}` is used                  |
+| **Second line**        | Template for the bottom line of the status. If empty, `Today: {time}` is used             |
 | **Show session timer** | Adds a timer to Discord: how long you have been in the current app (for example, "12:34") |
 
 ### Variables
 
 You can put variables in curly braces into the lines. Rastrata replaces them with current values:
 
-| Variable | What is inserted | Example |
-|---|---|---|
-| `{app}` | Name of the active app | Visual Studio Code |
-| `{site}` | The site open in the browser (requires "Track websites") | YouTube |
-| `{session}` | How long you have been in the current app in a row, since you switched to it | 42 min |
-| `{time}` | How much time you have spent in apps today | 5 h 12 min |
-| `{percent}` | What share of the 24 hours of the day that is | 21.7% |
-| `{top}` | The most used app today | Google Chrome |
+| Variable    | What is inserted                                                             | Example            |
+| ----------- | ---------------------------------------------------------------------------- | ------------------ |
+| `{app}`     | Name of the active app                                                       | Visual Studio Code |
+| `{site}`    | The site open in the browser (requires "Track websites")                     | YouTube            |
+| `{session}` | How long you have been in the current app in a row, since you switched to it | 42 min             |
+| `{time}`    | How much time you have spent in apps today                                   | 5 h 12 min         |
+| `{percent}` | What share of the 24 hours of the day that is                                | 21.7%              |
+| `{top}`     | The most used app today                                                      | Google Chrome      |
 
 Rules:
 
@@ -115,13 +114,13 @@ Rules:
 
 Examples:
 
-| Line | How it looks |
-|---|---|
-| `Using {app}` | Using Google Chrome |
-| `{app} · {session}` | Google Chrome · 42 min |
-| `Site: {site}` | Site: YouTube |
-| `Today {time} ({percent})` | Today 5 h 12 min (21.7%) |
-| `Top of the day: {top}` | Top of the day: Google Chrome |
+| Line                       | How it looks                  |
+| -------------------------- | ----------------------------- |
+| `Using {app}`              | Using Google Chrome           |
+| `{app} · {session}`        | Google Chrome · 42 min        |
+| `Site: {site}`             | Site: YouTube                 |
+| `Today {time} ({percent})` | Today 5 h 12 min (21.7%)      |
+| `Top of the day: {top}`    | Top of the day: Google Chrome |
 
 ## Data export and storage
 
@@ -129,14 +128,14 @@ Examples:
 
 All files are located next to the app:
 
-| File | What is inside |
-|---|---|
-| `stats.json` | Time in each app per day |
-| `names.json` | Display names of apps |
-| `icons.json` | App icons |
-| `sites.json` | Time on websites per day |
-| `siteicons.json` | Website icons |
-| `settings.json` | App settings |
+| File             | What is inside           |
+| ---------------- | ------------------------ |
+| `stats.json`     | Time in each app per day |
+| `names.json`     | Display names of apps    |
+| `icons.json`     | App icons                |
+| `sites.json`     | Time on websites per day |
+| `siteicons.json` | Website icons            |
+| `settings.json`  | App settings             |
 
 ### How to export
 

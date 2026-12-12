@@ -11,6 +11,8 @@ const { THEMES, themeLabel, isDark } = require("./js/themes");
 const { resolveTheme } = require("./js/theme-scheduler");
 
 const TRAY_FLAG_PATH = path.join(process.cwd(), "tray.flag");
+const CHECK_ICON =
+  '<svg class="check-ico" viewBox="0 0 16 16" width="14" height="14"><path d="M3 8.5l3.2 3.2L13 4.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
 function updateTrayFlag() {
   if (settings.autostart && settings.minimizeToTrayOnAutostart) {
@@ -39,6 +41,21 @@ applyTranslations(document);
 document
   .getElementById("btn-close")
   .addEventListener("click", () => win.hide());
+
+document
+  .getElementById("btn-minimize")
+  .addEventListener("click", () => win.minimize());
+
+let isMax = false;
+win.on("maximize", () => {
+  isMax = true;
+});
+win.on("unmaximize", () => {
+  isMax = false;
+});
+document
+  .getElementById("btn-fullscreen")
+  .addEventListener("click", () => (isMax ? win.unmaximize() : win.maximize()));
 
 const autostartEl = document.getElementById("setting-autostart");
 const trayEl = document.getElementById("setting-tray");
@@ -198,9 +215,8 @@ exportBtn.addEventListener("click", async () => {
   try {
     if (window.mainWindowRef) await window.mainWindowRef.flushDataToDisk();
     const { exportDir, copied } = exportData();
-    exportBtn.textContent = copied.length
-      ? t("btn.done") + " ✓"
-      : t("btn.nodata");
+    if (copied.length) exportBtn.innerHTML = t("btn.done") + " " + CHECK_ICON;
+    else exportBtn.textContent = t("btn.nodata");
     if (copied.length) nw.Shell.openItem(exportDir);
   } catch (err) {
     console.error("export failed:", err.message);
@@ -222,7 +238,7 @@ importBtn.addEventListener("click", async () => {
       importBtn.textContent = t("btn.nodata");
     } else {
       await window.mainWindowRef.reloadDataFromDisk();
-      importBtn.textContent = "✓";
+      importBtn.innerHTML = CHECK_ICON;
     }
   } catch (err) {
     console.error("import failed:", err.message);
